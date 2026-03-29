@@ -8,8 +8,12 @@
     "scheme": "mobileapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "extra": {
+      "googleClientId": "113955710962-r36koap4ll7q1m27t4t79ve1r83ms05d.apps.googleusercontent.com"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.walkzy.mobileapp"
     },
     "android": {
       "adaptiveIcon": {
@@ -18,8 +22,18 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
+      "package": "com.walkzy.mobileapp",
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
+    },
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "imageWidth": 220,
+      "resizeMode": "contain",
+      "backgroundColor": "#0A84FF",
+      "dark": {
+        "backgroundColor": "#0A84FF"
+      }
     },
     "web": {
       "output": "static",
@@ -28,14 +42,20 @@
     "plugins": [
       "expo-router",
       [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan QR codes."
+        }
+      ],
+      [
         "expo-splash-screen",
         {
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
+          "imageWidth": 220,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#0A84FF",
           "dark": {
-            "backgroundColor": "#000000"
+            "backgroundColor": "#0A84FF"
           }
         }
       ]

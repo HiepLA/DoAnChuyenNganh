@@ -1,41 +1,64 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Professional Blue Color Palette - Walkzy Brand
+const primaryBlue = '#0066FF';
+const primaryBlueDark = '#0052CC';
+const primaryBlueLight = '#3385FF';
+
+// Backgrounds - Clean and High Contrast
+const cleanWhite = '#FFFFFF';
+const softBlueGray = '#F0F2F5'; // Professional background gray/blue
+const surfaceGray = '#F8F9FA';
+
+// Dark Mode - Deep Indigo/Blue tones
+const deepIndigo = '#0F172A'; // Very dark blue instead of black
+const surfaceIndigo = '#1E293B';
+const textIndigo = '#F1F5F9';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: '#1E293B',
+    background: cleanWhite,
+    tint: primaryBlue,
+    icon: '#64748B',
+    tabIconDefault: '#64748B',
+    tabIconSelected: primaryBlue,
+    primary: primaryBlue,
+    primaryDark: primaryBlueDark,
+    primaryLight: primaryBlueLight,
+    accent: '#007AFF',
+    backgroundLight: softBlueGray, // Solid professional background
+    border: '#E2E8F0',
+    cardBackground: cleanWhite, // Solid white cards
+    shadow: 'rgba(0, 0, 0, 0.08)',
+    price: '#EF4444', // Keep price somewhat distinct, but let's use a nice red or blue
+    discountBadge: '#F59E0B', // Amber for badges
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: textIndigo,
+    background: deepIndigo,
+    tint: primaryBlueLight,
+    icon: '#94A3B8',
+    tabIconDefault: '#94A3B8',
+    tabIconSelected: primaryBlueLight,
+    primary: primaryBlue,
+    primaryDark: primaryBlueDark,
+    primaryLight: primaryBlueLight,
+    accent: '#3882FF',
+    backgroundLight: '#171E2E',
+    border: '#334155',
+    cardBackground: surfaceIndigo,
+    shadow: 'rgba(0, 0, 0, 0.3)',
+    price: '#F87171',
+    discountBadge: '#FBBF24',
   },
 };
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
